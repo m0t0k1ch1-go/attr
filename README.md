@@ -1,6 +1,8 @@
 # attr - A generic key-value attribute
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/m0t0k1ch1-go/attr.svg)](https://pkg.go.dev/github.com/m0t0k1ch1-go/attr)
+[![lint](https://github.com/m0t0k1ch1-go/attr/actions/workflows/lint.yaml/badge.svg)](https://github.com/m0t0k1ch1-go/attr/actions/workflows/lint.yaml)
+[![vulncheck](https://github.com/m0t0k1ch1-go/attr/actions/workflows/vulncheck.yaml/badge.svg)](https://github.com/m0t0k1ch1-go/attr/actions/workflows/vulncheck.yaml)
 [![test](https://github.com/m0t0k1ch1-go/attr/actions/workflows/test.yaml/badge.svg)](https://github.com/m0t0k1ch1-go/attr/actions/workflows/test.yaml)
 [![codecov](https://codecov.io/gh/m0t0k1ch1-go/attr/graph/badge.svg?token=256B7QEETA)](https://codecov.io/gh/m0t0k1ch1-go/attr)
 
